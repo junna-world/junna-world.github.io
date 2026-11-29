@@ -1,14 +1,5 @@
 # junna-world.github.io
 
-서비스별 공개 페이지(지원·개인정보처리방침). 서비스마다 폴더 하나.
+**이전됨.** 공개 페이지는 https://zzundi-studio.github.io 로 옮겼다(저장소 `zzundi-studio/zzundi-studio.github.io`).
 
-| 폴더 | 원본 |
-|---|---|
-| `dodgebug/` | mono-repo `dodgebug/site/` |
-| `weroomi/` | mono-repo `weroomi/site/` |
-| `drakeling/` | mono-repo `drakeling/site/` |
-| `ddakji/` | mono-repo `ddakji/` 의 `npm run build` 결과(dist). 게임 본체 |
-
-원본은 mono-repo에 있다. 여기는 그 복사본이다.
-
-`app-ads.txt`는 광고 판매자 인증 파일이라 도메인 맨 위에 있어야 한다(AdMob 게시자 pub-6364500150208442). 원본은 mono-repo `dodgebug/site/app-ads.txt`.
+여기 남은 파일은 앱스토어에 등록됐던 옛 주소를 새 주소로 보내는 리다이렉트다. `app-ads.txt`는 옛 마케팅 URL로 조회될 수 있어 그대로 둔다. `ddakji/assets`는 지워도 된다.
