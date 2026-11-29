@@ -7,6 +7,7 @@
 | `dodgebug/` | mono-repo `dodgebug/site/` |
 | `weroomi/` | mono-repo `weroomi/site/` |
 | `drakeling/` | mono-repo `drakeling/site/` |
+| `ddakji/` | mono-repo `ddakji/` 의 `npm run build` 결과(dist). 게임 본체 |
 
 원본은 mono-repo에 있다. 여기는 그 복사본이다.
 
